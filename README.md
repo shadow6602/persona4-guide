@@ -1,6 +1,3 @@
-# persona4-guide
-Interactive Twine guide to the world and story of Persona 4, made for people who haven't played it.
-
 # Persona 4 Interactive Guide
 
 An interactive guide to the world and story of Persona 4 for people who haven't played the game. Click the links to move through its 12 pages.
